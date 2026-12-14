@@ -1,0 +1,9 @@
+node_modules/
+.env
+out/
+stills/
+voice/
+models/
+kokoro-windows/
+*.mp4
+*.log
